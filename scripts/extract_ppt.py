@@ -1,6 +1,8 @@
 import sys
 from pptx import Presentation
-
+import tempfile
+import subprocess
+import os
 def extract_ppt_text(ppt_path, start_page=None, end_page=None):
     """
     Extract text from PowerPoint slides.
@@ -34,6 +36,30 @@ def extract_ppt_text(ppt_path, start_page=None, end_page=None):
             for shape in slide.shapes:
                 if hasattr(shape, "text") and shape.text.strip():
                     slide_text.append(shape.text.strip())
+                
+                # Check for images and run OCR
+                if hasattr(shape, "image"):
+                    try:
+                        image = shape.image
+                        image_bytes = image.blob
+                        image_ext = image.ext
+                        
+                        with tempfile.TemporaryDirectory() as temp_dir:
+                            img_path = os.path.join(temp_dir, f"image.{image_ext}")
+                            with open(img_path, "wb") as f:
+                                f.write(image_bytes)
+                            
+                            # Run tesseract
+                            result = subprocess.run(
+                                ["tesseract", img_path, "stdout"],
+                                capture_output=True, text=True, check=False
+                            )
+                            ocr_text = result.stdout.strip()
+                            if ocr_text:
+                                slide_text.append(f"[Image OCR]: {ocr_text}")
+                    except Exception as e:
+                        print(f"Warning: Failed to extract text from image on slide {i+1}: {e}", file=sys.stderr)
+
             if slide_text:
                 text.append(f"--- Slide {i+1} ---\n" + "\n".join(slide_text))
         

@@ -34,11 +34,13 @@ Start with what the student did well. Be specific.
 - "Your explanation of [topic] was clear and accurate."
 
 ### Part 2: Improvement Suggestion (ONLY if Score < 7)
-Suggest what could be better, WITHOUT mentioning deductions.
+Suggest what could be better, WITHOUT mentioning deductions or scores.
 - **DO**: "For future summaries, I suggest using paragraph structure rather than bullet points."
-- **DO**: "Next time, try to connect these concepts into a more unified narrative."
+- **DO**: "Next time, ideally, try to connect these concepts into a more unified narrative."
 - **DON'T**: "I deducted points because you used bullets."
 - **DON'T**: "You lost points for missing X."
+- **DON'T**: "To improve your score next time..."
+**Crucial Rule**: Never explicitly state that taking an action will yield a better score. Frame it purely as an educational suggestion using "I suggest", "Ideally", or "Try to".
 
 ### Part 3: Study Hint (ALWAYS include)
 Hint at what they should review (often related to what they missed for midterm). 

@@ -114,7 +114,10 @@ Examples:
 #### For EACH student (1 to N):
 
 1. **Extract Evidence**: Quote relevant passages from their submission
-2. **Score Each Category**: Use decision rules in `references/rubric.md`
+2. **Score Each Category**: **CRITICAL**: You MUST use the exact decision rules in `references/rubric.md`. Do not rely on assumptions or intuition.
+   - **Logic/Reasoning**: Carefully check for logical consistency, conceptual accuracy, and typos. Do not be lazy. If there are typos, flag them. If concepts are incorrectly described, deduct points as per the rubric.
+   - **Personal Interest**: Remember that citing external references/literature explicitly counts toward this point.
+   - **Midterm Relevance**: You MUST check if the quantitative or reasoning content provided is explicitly related to *this week's* midterm material (as defined in `proposed_coverage.md`). Do not just list random facts. If no midterm topics relate to their summary, explicitly state "No relevant topics found for this week's midterm" and automatically give them 1 point for the Midterm category.
 3. **Write TA Comment**: Follow template in `references/grading_report_template.md`
 4. **Check off**: Mark student complete in checklist
 
@@ -216,8 +219,10 @@ After identifying potential questions, verify each is a **genuine question for t
 - **Off-topic submissions**: If a submission covers topics NOT in the submission folder's `proposed_coverage.md` Core Concepts (i.e., content from a different week's lecture):
   - Give **Coverage = 0**
   - **Still grade ALL other categories normally** (Logic/Reasoning, Personal Interest, Creativity, Midterm)
-  - Note in comments which topic they actually wrote about
   - Example: Student wrote about subduction zones instead of Isostasy → Coverage=0, but if their reasoning is good → Logic=3, if they asked questions → Creativity=1, etc.
+- **Logic & Accuracy Check**: Be meticulous in checking for logical errors, conceptual misunderstandings, and typos.
+- **Personal Interest citations**: Citing outside literature gets the Personal Interest point.
+- **Midterm Relevance**: Midterm content must be relevant to the *current week's* topics. If you determine there are no relevant midterm topics to test them on based on their summary subject, explicitly output "No relevant topics found" and give them the 1 point anyway.
 
 ### Text Extraction Failures:
 - If `extracted_submissions.txt` shows `[TEXT EXTRACTION FAILED]` for a student, use `view_file` tool to read the PDF directly from the path provided.

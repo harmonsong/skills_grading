@@ -57,6 +57,7 @@
 |   | • Mentions a specific personal experience (e.g., "I visited...", "I noticed...") |
 |   | • Applies a concept to a real-world situation not in the lecture |
 |   | • Makes an inference or prediction based on lecture principles |
+|   | • Cites external references or literature not required by the assignment |
 | 0 | None of the above. Generic statements like "I found this interesting" do NOT count. |
 
 **Examples that DO count**: "When I hiked in Scotland...", "This explains why my local lake...", "If X is true, then Y should happen."
@@ -136,10 +137,11 @@
 2. **Hinting**: If student is MISSING specific facts → use for TA hint ("I suggest you review the thickness values...")
 
 **Decision process**:
-1. Check if student correctly defines/explains key midterm terms (isostasy, lithosphere/asthenosphere, etc.)
-2. Check if student includes specific numerical facts from Midterm-Relevant Facts list
-3. If EITHER is present → score = 1
-4. Note which **facts** are missing → use for TA hint (facts only, not term definitions)
+1. Check if the topic of the student's summary relates to the core midterm topics defined in `proposed_coverage.md`. If the topic is entirely unrelated to anything on the midterm, explicitly state "No relevant topics found" and automatically score **1**.
+2. If the topic IS relevant, check if student correctly defines/explains key midterm terms (isostasy, lithosphere/asthenosphere, etc.)
+3. Check if student includes specific numerical facts from Midterm-Relevant Facts list
+4. If EITHER is present → score = 1
+5. Note which **facts** are missing → use for TA hint (facts only, not term definitions)
 
 ---
 
